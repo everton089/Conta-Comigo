@@ -1,0 +1,204 @@
+:root {
+    --bg: #f8fafc;
+    --primary: #2b6ef6;
+    --text: #0f172a;
+    --muted: #64748b;
+    --card: #fff;
+    --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  
+  .top-bar {
+    background: var(--card);
+    box-shadow: var(--shadow);
+    padding: 15px 0;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .brand {
+    font-weight: 700;
+    font-size: 22px;
+    text-decoration: none;
+    color: var(--primary);
+  }
+  
+  .brand span {
+    color: var(--text);
+  }
+  
+  .menu {
+    float: right;
+  }
+  
+  .menu a {
+    color: var(--muted);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+  }
+  
+  .menu a:hover {
+    color: var(--primary);
+  }
+  
+  .intro {
+    margin-top: 50px;
+  }
+  
+  .intro h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  
+  .intro p {
+    color: var(--muted);
+    margin-bottom: 15px;
+  }
+  .video-section {
+    margin-top: 50px;
+    text-align: center;
+  }
+  
+  .video-section h2 {
+    margin-bottom: 10px;
+  }
+  
+  .video-link {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background 0.2s;
+  }
+  
+  .video-link:hover {
+    background: #1d4ed8;
+  }
+  
+  .quiz-section {
+    margin-top: 60px;
+    background: var(--card);
+    box-shadow: var(--shadow);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+  }
+  
+  
+  .question {
+    margin-bottom: 25px;
+  }
+  
+  .question h3 {
+    margin-bottom: 10px;
+    color: var(--text);
+  }
+  
+  .off{
+    width: 0px;
+    height: 0px;
+    overflow: hidden;
+  }
+  
+  .options {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .options li {
+    margin-bottom: 6px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: #f1f5f9;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .options li:hover {
+    background: #e2e8f0;
+  }
+  
+  .footer {
+    text-align: center;
+    padding: 30px 0;
+    color: var(--muted);
+    font-size: 14px;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 50px;
+  }
+.conteudo-externo {
+  margin-top: 40px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.iframe-conteudo {
+  width: 100%;
+  height: 400px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 15px;
+  background: #f9fafb;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.08);
+}
+
+.resultado {
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 10px;
+  margin-top: 12px;
+  padding: 12px 16px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+}
+
+.ativo {
+  max-height: 400px; 
+  opacity: 1;
+  background: #fffafc;
+  border-left: 4px solid #ef4444;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+@media (max-width: 600px) {
+  .iframe-conteudo {
+    height: 300px;
+  }
+}
+
+  
+  @media (max-width: 600px) {
+    .intro h1 {
+      font-size: 28px;
+    }
+    .menu {
+      float: none;
+      text-align: center;
+      margin-top: 10px;
+    }
+  }

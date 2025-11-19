@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+
+  <title>Login — Conta Comigo</title>
+  
+</head>
+<body>
+  <div class="card">
+    <div class="tabs">
+      <button id="tab-login">Login</button>
+      <button id="tab-register">Registrar</button>
+    </div>
+
+    <div id="form-login">
+      <h3>Entrar</h3>
+      <input id="login-username" placeholder="Usuário" />
+      <input id="login-password" type="password" placeholder="Senha" />
+      <button id="btn-login">Entrar</button>
+      <div id="login-msg" class="message"></div>
+    </div>
+
+    <div id="form-register" style="display:none">
+      <h3>Registrar</h3>
+      <input id="reg-username" placeholder="Usuário" />
+      <input id="reg-password" type="password" placeholder="Senha" />
+      <input id="reg-fullname" placeholder="Nome completo (opcional)" />
+      <input id="reg-email" placeholder="Email (opcional)" />
+      <button id="btn-register">Criar conta</button>
+      <div id="reg-msg" class="message"></div>
+    </div>
+  </div>
+</body>
+</html>
